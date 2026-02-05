@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Elite Renovations - Naperville, IL. Professional home remodeling, basement finishing, painting, and grout replacement services. Quality craftsmanship you can trust.">
+  <meta name="keywords" content="home renovation, basement finishing, remodeling, painting, Naperville, Illinois, grout replacement">
+  <meta name="author" content="Elite Renovations">
+  <title>Elite Renovations | Naperville, IL</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box; font-family:'Roboto', sans-serif;}
+    body {line-height:1.6;}
+    header {background:#1a1a1a; color:white; padding:20px 0;}
+    nav {display:flex; justify-content:space-around; align-items:center;}
+    nav a {color:white; text-decoration:none; font-weight:bold; padding:0 15px;}
+    nav a:hover {color:#f39c12;}
+    .hero {background:url('https://via.placeholder.com/1600x600') center/cover no-repeat; height:600px; display:flex; justify-content:center; align-items:center; color:white; text-align:center;}
+    .hero h1 {font-size:3rem; margin-bottom:20px; text-shadow:2px 2px 5px rgba(0,0,0,0.7);}
+    .hero a {background:#f39c12; padding:15px 30px; color:white; text-decoration:none; font-weight:bold; border-radius:5px;}
+    section {padding:60px 20px; max-width:1200px; margin:0 auto;}
+    h2 {text-align:center; margin-bottom:40px; color:#333;}
+    .services, .testimonials, .gallery {display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); gap:30px;}
+    .service-item, .testimonial-item, .gallery-item {background:#f4f4f4; padding:20px; border-radius:8px; text-align:center;}
+    .contact form {display:flex; flex-direction:column; gap:15px; max-width:600px; margin:0 auto;}
+    .contact input, .contact textarea {padding:10px; border-radius:5px; border:1px solid #ccc; width:100%;}
+    .contact button {padding:15px; background:#f39c12; border:none; color:white; font-weight:bold; border-radius:5px; cursor:pointer;}
+    footer {background:#1a1a1a; color:white; text-align:center; padding:20px; margin-top:40px;}
+    iframe {border:0; width:100%; height:400px; border-radius:8px;}
+    @media(max-width:768px){nav{flex-direction:column;}} 
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <div><h2>Elite Renovations</h2></div>
+    <div>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div>
+    <h1>Your Dream Home, Renovated Right</h1>
+    <a href="#contact">Get a Free Estimate</a>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Elite Renovations</h2>
+  <p style="text-align:center; max-width:800px; margin:0 auto;">Based in Naperville, IL, Elite Renovations has over 10 years of experience transforming homes. We specialize in remodeling, basement finishing, painting, and more. Our mission is to deliver high-quality craftsmanship with honesty and integrity.</p>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="service-item">
+      <h3>Basement Finishing</h3>
+      <p>Transform your basement into a functional, beautiful living space.</p>
+    </div>
+    <div class="service-item">
+      <h3>Remodeling</h3>
+      <p>Kitchen, bathroom, or whole-home remodeling tailored to your style.</p>
+    </div>
+    <div class="service-item">
+      <h3>Painting</h3>
+      <p>Interior and exterior painting with flawless, long-lasting results.</p>
+    </div>
+    <div class="service-item">
+      <h3>Grout & Tile</h3>
+      <p>Professional grout replacement and tile work for a clean finish.</p>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>Project Gallery</h2>
+  <div class="gallery">
+    <div class="gallery-item"><img src="https://via.placeholder.com/300" alt="Project 1" style="width:100%; border-radius:5px;"></div>
+    <div class="gallery-item"><img src="https://via.placeholder.com/300" alt="Project 2" style="width:100%; border-radius:5px;"></div>
+    <div class="gallery-item"><img src="https://via.placeholder.com/300" alt="Project 3" style="width:100%; border-radius:5px;"></div>
+    <div class="gallery-item"><img src="https://via.placeholder.com/300" alt="Project 4" style="width:100%; border-radius:5px;"></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <form action="https://formspree.io/f/yourformid" method="POST">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <input type="text" name="phone" placeholder="Phone Number">
+    <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+  <p style="text-align:center; margin-top:20px;">Or call us at (555) 123-4567</p>
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2967.123456789012!2d-88.183!3d41.615!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880e9d2a5f12345%3A0xabcdef1234567890!2sNaperville%2C%20IL!5e0!3m2!1sen!2sus!4v1600000000000!5m2!1sen!2sus" allowfullscreen></iframe>
+</section>
+
+<footer>
+  <p>&copy; 2026 Elite Renovations | Naperville, IL</p>
+</footer>
+
+</body>
+</html>
